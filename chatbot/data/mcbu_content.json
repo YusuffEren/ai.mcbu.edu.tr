@@ -1,0 +1,58 @@
+[
+    {
+        "title": "MCBÜ Hakkında",
+        "content": "Manisa Celal Bayar Üniversitesi (MCBÜ), 1990 yılında kurulmuş olup Manisa ilinde faaliyet gösteren bir devlet üniversitesidir. Üniversite, 12 fakülte, 4 yüksekokul, 13 meslek yüksekokulu, 3 enstitü ve 1 konservatuvar ile eğitim vermektedir. Ana kampüs Şehit Prof. Dr. İlhan Varank Yerleşkesi'nde (Muradiye) bulunmaktadır.",
+        "keywords": ["mcbu", "üniversite", "manisa", "eğitim", "kampüs", "hakkında", "tarihçe"],
+        "url": "https://www.mcbu.edu.tr/",
+        "category": "genel"
+    },
+    {
+        "title": "Öğrenci İşleri İletişim",
+        "content": "MCBÜ Öğrenci İşleri Daire Başkanlığı iletişim bilgileri: Telefon 0 236 201 10 00, e-posta ogrenciisleri@cbu.edu.tr, web adresi https://ogrenciisleri.mcbu.edu.tr/. Kayıt, transkript, öğrenci belgesi, burs, akademik takvim, ders programı, sınav tarihi, mezuniyet, yatay geçiş, çift anadal, yandal ve harç ödeme işlemleri buradan yürütülür.",
+        "keywords": ["öğrenci işleri", "kayıt", "transkript", "burs", "akademik takvim", "mezuniyet", "iletişim", "telefon"],
+        "url": "https://ogrenciisleri.mcbu.edu.tr/",
+        "category": "ogrenci_isleri"
+    },
+    {
+        "title": "Yapay Zeka ve İnovasyon Atölyesi Hakkında",
+        "content": "MCBÜ Yapay Zeka ve İnovasyon Atölyesi, Proje Koordinasyon Uygulama ve Araştırma Merkezi bünyesinde faaliyet gösterir. Atölyenin misyonu teknolojik gelişmelere uyumlu eğitimlerle bilime ilgi duyan bireylerin bilgi ve becerilerini geliştirmektir. Vizyonu ise üniversitenin bölgesel, ulusal ve uluslararası düzeyde toplum ve sanayi kuruluşlarıyla iş birliğini güçlendirmektir.",
+        "keywords": ["atölye", "yapay zeka", "inovasyon", "misyon", "vizyon", "proje", "merkez"],
+        "url": "https://ai.mcbu.edu.tr/",
+        "category": "genel"
+    },
+    {
+        "title": "Verilen Eğitimler",
+        "content": "Atölyemizde şu eğitimler verilmektedir: 3D Modelleme, Arduino, Micro:bit, STREAM Eğitimi, Kodlama, Metaverse, Deneyap Kart, Robotik ve Yapay Zeka. Bu eğitimlerde uzman eğitmenler görev almaktadır.",
+        "keywords": ["eğitim", "3d modelleme", "arduino", "microbit", "stream", "kodlama", "metaverse", "deneyap", "robotik", "yapay zeka"],
+        "url": "https://ai.mcbu.edu.tr/",
+        "category": "genel"
+    },
+    {
+        "title": "Atölye İletişim",
+        "content": "Yapay Zeka ve İnovasyon Atölyesi iletişim bilgileri: E-posta projemerkezi@cbu.edu.tr, telefon +90 236 201 11 69, adres MCBÜ Rektörlüğü A Blok Şehit Prof. Dr. İlhan Varank Yerleşkesi Yunusemre/Manisa. Web sitesi: https://ai.mcbu.edu.tr/",
+        "keywords": ["iletişim", "telefon", "e-posta", "adres", "ulaşım", "nerede"],
+        "url": "https://ai.mcbu.edu.tr/",
+        "category": "genel"
+    },
+    {
+        "title": "TÜBİTAK Projeleri",
+        "content": "Atölyemiz TÜBİTAK projeleri kapsamında çalışmalar yürütmektedir. Fuzzy Logic 2 Projesi (TÜBİTAK 4005) Gaziantep Üniversitesi'nde tamamlanmıştır. MULTİMAT Projesi (TÜBİTAK Matematik Yılı Özel Çağrısı) 20 farklı şehirden 25 ortaokul matematik öğretmeninin katılımıyla gerçekleştirilmiştir.",
+        "keywords": ["tubitak", "proje", "fuzzy logic", "multimat", "matematik", "eğitim"],
+        "url": "https://ai.mcbu.edu.tr/",
+        "category": "tubitak"
+    },
+    {
+        "title": "STREAM It Up Projesi",
+        "content": "STREAM It Up projesi ABD Büyükelçiliği tarafından desteklenen bir projedir. 81 ilden 81 lise öğrencisine STREAM, Yapay Zeka ve Metaverse eğitimleri verilmiştir. Proje ABD Büyükelçiliği tarafından ikinci ve üçüncü kez desteklenmeye hak kazanmıştır.",
+        "keywords": ["stream", "stream it up", "abd", "büyükelçilik", "lise", "öğrenci", "destek"],
+        "url": "https://ai.mcbu.edu.tr/",
+        "category": "stream"
+    },
+    {
+        "title": "Atölye Yönetimi",
+        "content": "Proje Koordinasyon Uygulama ve Araştırma Merkezi Müdürü Doç. Dr. İlker Çetin KESKİN, Müdür Yardımcısı Doç. Dr. Mehmet İsmail KATI'dır. Akademik kadroda Öğr. Gör. Mehmet Nuri ÖĞÜT (Atölye Yürütücüsü), Öğr. Gör. Dilek KARACA ve Öğr. Gör. Dr. Görkem AYDOĞDU bulunmaktadır.",
+        "keywords": ["yönetim", "müdür", "akademik", "kadro", "öğretim görevlisi", "yönetim kurulu"],
+        "url": "https://ai.mcbu.edu.tr/",
+        "category": "genel"
+    }
+]

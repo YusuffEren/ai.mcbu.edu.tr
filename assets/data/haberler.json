@@ -1,0 +1,86 @@
+[
+  {
+    "id": 38,
+    "title": "MCBÜ’ye Hoşgeldin Etkinliği’nde Öğrencilerle Buluştuk!",
+    "image": "./assets/img/news/oryantasyon_kapak.png",
+    "kategori": "etkinlik",
+    "modalId": "haberDetay38",
+    "contentImage": "./assets/img/news/oryantasyon_icerik.png",
+    "modalTextHtml": "<p>📌 1-2 Ekim tarihlerinde gerçekleştirilen <b>MCBÜ’ye Hoşgeldin Etkinliği</b> kapsamında, Proje Koordinasyon Uygulama ve Araştırma Merkezi olarak standımızla yerimizi aldık.</p> <p>Merkezimiz bünyesinde; <b>MCBÜ Yapay Zekâ ve İnovasyon Atölyesi</b> çatısı altında <b>TÜBİTAK, TEKNOFEST ve Erasmus projelerinden</b>, ulusal ve uluslararası iş birliklerine; dijital ve teknolojik yazılım geliştirmeden mobil uygulama süreçlerine kadar geniş bir yelpazede çalışmalar yürütüyoruz.</p> <p>📍 Öğrencilerimizin hem akademik hem de kişisel gelişimini destekleyen; proje gönüllülerinin bir araya geldiği, üretim ve yeniliklerin merkezi olan <b>Proje Koordinasyon Uygulama ve Araştırma Merkezi</b>, tüm öğrencilerimize kapılarını açıyor.</p>"
+  },
+  {
+    "id": 39,
+    "title": "Zeynep Gülin Öngör Kız Mesleki ve Teknik Anadolu Lisesi Öğrencileri Merkezimizdeydi!",
+    "image": "./assets/img/news/meslek_lisesi_kapak.png",
+    "kategori": "etkinlik",
+    "modalId": "haberDetay39",
+    "contentImage": "./assets/img/news/mesleklisesi_icerik.png",
+    "modalTextHtml": "<p>Üniversitemizi temsilen Öğr. Gör. Mehmet Nuri Öğüt ve merkezimiz öğrencilerinden Begüm Çetin, gençlere TÜBİTAK, TEKNOFEST ve Erasmus+ projeleri üzerine kapsamlı ve ilham verici bir sunum gerçekleştirdi. 🚀🌍</p> <p>Sunum kapsamında, üniversitemizin Teknofest yolculuğu, kazanılan başarılar ve elde edilen dereceler öğrencilerle paylaşıldı. Ayrıca lise öğrencilerinin de katılım sağlayabileceği uluslararası projeler ve yarışmalar hakkında bilgilendirmeler yapıldı.</p> <p>🌟 Gençlerimizin erken yaşta proje kültürüyle tanışması, bilimsel düşünme, teknoloji geliştirme ve inovatif yaklaşımları keşfetmeleri için atılan bu adım oldukça verimli geçti. Öğrencilerimizin soruları ve ilgileri, geleceğe dair umutlarımızı daha da güçlendirdi.</p> <p>💡 Proje Koordinasyon Uygulama ve Araştırma Merkezi olarak, gençlerimizin bilim, teknoloji ve inovasyon yolculuğuna ışık tutmaya devam edeceğiz.</p>",
+    "data-filter": "filter-mobile"
+  },
+  {
+    "id": 40,
+    "title": "MCBÜ Proje Serüveni Manisa Fen Lisesi’nde 🎓✨",
+    "image": "./assets/img/news/fen_lisesi_kapak.png",
+    "kategori": "etkinlik",
+    "modalId": "haberDetay40",
+    "contentImage": "./assets/img/news/fen_lisesi_icerik.png",
+    "modalTextHtml": "<p>Üniversitemizi temsilen Proje Koordinasyon Uygulama ve Araştırma Merkezi Öğr. Gör. Mehmet Nuri Öğüt ile merkezimiz öğrencilerinden Hakan Çevik ve Ali Alper Tellioğlu, “MCBÜ’nün Proje Serüveni” başlıklı sunumlarıyla Manisa Fen Lisesi öğrencileriyle bir araya geldi. 🎓✨</p><p>🌟 Sunumda, TEKNOFEST sürecimizdeki yolculuğumuz, elde edilen başarılarımız ve alınan dereceler gençlerle paylaşıldı. Katılımcı öğrencilere, üniversitemizin proje kültürü, araştırma vizyonu ve farklı alanlarda ortaya koyduğu örnek çalışmalar aktarılırken; onların da ilham alabileceği başarı hikâyelerine yer verildi.</p><p>📌 Bunun yanı sıra lise öğrencilerinin aktif olarak katılım sağlayabileceği TEKNOFEST, TÜBİTAK ve Erasmus projeleri hakkında detaylı bilgilendirmeler yapıldı. Öğrencilerin gelecekte kendi projelerini nasıl geliştirebilecekleri, hangi fırsatları değerlendirebilecekleri ve proje süreçlerine nasıl dahil olabilecekleri üzerine örnekler verildi. Gençlerimizin bilim ve teknoloji yolculuğuna ışık tutmaya devam ediyoruz! 💡💻</p>",
+    "data-filter": "filter-mobile"
+  },
+  {
+    "id": 41,
+    "title": "Fuzzy Logic 2 Projesi Başarıyla Tamamlandı!",
+    "image": "./assets/img/news/fuzzy1.png",
+    "kategori": "tubitak",
+    "modalId": "haberDetay41",
+    "contentImage": "./assets/img/news/fuzzy1.png",
+    "modalTextHtml": "<p><strong>TÜBİTAK 4005 Yenilikçi Eğitim Uygulamaları Destekleme Programı</strong> kapsamında yürütülen \"Fuzzy Logic 2\" projesi, 10-15 Eylül 2024 tarihleri arasında Gaziantep Üniversitesi ev sahipliğinde başarıyla tamamlandı.</p><p>Proje, gençlerin matematiğe olan ilgisini artırmayı ve matematiği günlük hayatla entegre etmeyi hedefleyen yenilikçi eğitim uygulamalarıyla öne çıkıyor. Manisa Celal Bayar Üniversitesi'nin de paydaşı olduğu projede, <strong>Doç. Dr. Tuğba Han ŞİMŞEKLER DİZMAN</strong> yürütücü olarak görev alırken, Manisa Celal Bayar Üniversitesi'nden <strong>Öğretim Görevlisi Mehmet Nuri ÖĞÜT</strong> proje uzmanı olarak yer aldı.</p><p>\"Fuzzy Logic 2\" projesi, gençlerin matematiği sadece bir ders olarak değil, hayatın her alanında kullanılan güçlü bir araç olarak görmelerini sağlama amacı taşıyor. Bu doğrultuda, gençlere bulanık mantık ve yapay zeka gibi geleceğin teknolojileri hakkında temel bilgiler verilerek problem çözme, analiz ve sentez yeteneklerinin geliştirilmesi hedeflendi. Proje kapsamında gençler, bulanık mantık sayesinde günlük hayatın karmaşıklığını matematiksel modellerle ifade etmeyi öğrendi.</p>",
+    "data-filter": "filter-mobile"
+  },
+  {
+    "id": 42,
+    "title":"STREAM, Yapay Zeka ve Metaverse Kongresi Başarıyla Tamamlandı!",
+    "image":"./assets/img/news/siu3_kongre.png",
+    "kategori":"stream",
+    "modalId":"haberDetay42",
+    "contentImage":"./assets/img/news/siu3_kongre.png",
+    "modalTextHtml":"<p>Heyecanla beklenen <strong>Uluslararası STREAM, Yapay Zeka ve Metaverse Kongresi</strong> başarıyla tamamlandı. Manisa Celal Bayar Üniversitesi ve STEM Eğitimcileri Derneği yürütücülüğünde hazırlanan ve Amerika Birleşik Devletleri Büyükelçiliği tarafından 3. kez desteklenen “STREAM It Up-3!” Projesi’nin 9. aşaması olan kongre, 24-25 Haziran 2024 tarihlerinde Microsoft Teams üzerinden online olarak gerçekleştirildi.</p><p>Projenin paydaşları arasında şu kurumlar yer aldı:</p><ul><li>Regional English Language Office (RELO)</li><li>T.C Sanayi ve Teknoloji Bakanlığı</li><li>Manisa İl Milli Eğitim Müdürlüğü</li><li>Şanlıurfa İl Milli Eğitim Müdürlüğü</li><li>Zafer Kalkınma Ajansı</li><li>ENM Digital, LEGO Education, Teknokta ve Preptest</li></ul><p>Kongre açılışı, proje yürütücüsü <strong>Öğr. Gör. Mehmet Nuri ÖĞÜT</strong>'ün bilgilendirme sunumu ile başladı. Ardından ABD Ankara Büyükelçiliği Eğitim Ataşesi <strong>John SILVER</strong> ve Manisa Celal Bayar Üniversitesi Rektörü <strong>Prof. Dr. Rana KİBAR</strong>’ın açılış konuşmaları ile devam etti.</p><p>Kongrede ayrıca, üniversite öğrencilerinin TÜBİTAK 2209 projelerini tanıttıkları oturumlar ve özel davetli konuşmacı <strong>TÜBİTAK Başkanı Prof. Dr. Hasan MANDAL</strong>'ın \"Yapay Zeka ve STREAM Ekosistemimizi Gençlerimizle Birlikte Geliştiriyoruz\" başlıklı söyleşisi büyük ilgi gördü.</p><p>Diğer davetli konuşmacılar arasında Education USA'dan <strong>Guldenur COLLINS</strong>, Manisa Teknokent'ten <strong>Osman ÇULHA</strong> ve Dokuz Eylül Üniversitesi'nden <strong>Prof. Dr. Ülviye AYDIN</strong> gibi değerli isimler yer aldı. Kongre, 2 günün sonunda başarıyla tamamlandı.</p>"
+  },
+  {
+    "id": 43,
+    "title": "PAGİT Arduino Akıllı Tasarım Atölyesi Eğitimimiz Başarıyla Tamamlandı!",
+    "image": "./assets/img/news/ard.png",
+    "kategori": "etkinlik",
+    "modalId": "haberDetay43",
+    "contentImage": "./assets/img/news/ard.png",
+    "modalTextHtml": "<p>Yapay Zeka ve İnovasyon Atölyesi ev sahipliğinde yapılan arduino etkinliğimize katılan tüm arkadaşlarımıza büyük bir teşekkür etmek istiyoruz! Sizin katılımınızla etkinliğimiz çok daha özel bir hal aldı. Harika bir gün geçirdik, bir sonraki etkinliğimizi sabırsızlıkla bekliyoruz!</p>"
+  },
+  {
+    "id": 44,
+    "title": "TÜBİTAK MATEMATİK YILI ÖZEL ÇAĞRISI “MULTİDİSİPLİNER YÖNTEMLERLE STREAM TEMELLİ MATEMATİK EĞİTİMİ (MULTİMAT)” PROJESİ TAMAMLANDI!",
+    "image": "./assets/img/news/multimat.jpeg",
+    "kategori": "tubitak",
+    "modalId": "haberDetay44",
+    "contentImage": "./assets/img/news/multimat.jpeg",
+    "modalTextHtml": "<p>23-30 Ocak 2023 tarihleri arasında <strong>Manisa Celal Bayar Üniversitesi</strong> yürütücülüğünde toplam yedi paydaş iş birliğiyle hayata geçirilen TÜBİTAK Matematik Yılı Özel Çağrısı “Multidisipliner Yöntemlerle STREAM Temelli Matematik Eğitimi (MultiMat)” projesi tamamlandı.</p><p>Projenin açılış törenine, MCBÜ Rektör Yardımcısı <strong>Prof. Dr. Mustafa Kazaz</strong>, Manisa İl Eğitim Müdürü <strong>Mustafa Dikici</strong>, protokol üyeleri, katılımcılar, uzmanlar ve rehberler katıldı. Proje yürütücüsü <strong>Öğr. Gör. Mehmet Nuri Öğüt</strong>’ün açılış konuşmasının ardından <strong>Prof. Dr. Ali Bozkurt</strong> ve Manisa İl Eğitim Müdürü <strong>Mustafa Dikici</strong>’nin konuşmalarıyla birlikte projenin açılışı gerçekleşti.</p><p>Projede birçok farklı eğitime yer verildi:</p><ul><li>Kriptografi ve güncel uygulamaları</li><li>Tasarım Odaklı Düşünme ile mühendislik ve matematik ilişkisi</li><li>Robotik bilimindeki matematik uygulamaları ve Olasılık</li><li>Artırılmış gerçeklik ve Öyküleme/problem kurma teknikleri</li><li>Fraktal Geometri ve doğadaki yansımaları</li><li>Matematik yazılımlarının öğretimde kullanılması</li><li>Bilgisayar grafiklerinin matematiksel temelleri</li></ul><p>Projenin ikinci gününde Manisa Celal Bayar Üniversitesi Rektörü <strong>Prof. Dr. Ahmet Ataç</strong>, derslerin gerçekleştirildiği alana ziyarette bulundu. 20 farklı şehirden 25 ortaokul matematik öğretmeninin katıldığı proje, sekiz gün boyunca yoğun ve coşkulu bir şekilde devam etti.</p><p>Proje yürütücüsü <strong>Öğr. Gör. Mehmet Nuri Öğüt</strong>’ün konuşmasıyla başlayan kapanış töreni, teşekkür ve katılım belgelerinin dağıtılması ile sona erdi.</p>"
+  },
+  {
+    "id": 45,
+    "title": "STREAM IT UP!-2 PROJE LANSMANI GERÇEKLEŞTİ!",
+    "image": "./assets/img/news/SIU2lansman.jpeg",
+    "kategori": "etkinlik",
+    "modalId": "haberDetay45",
+    "contentImage": "./assets/img/news/SIU2lansman.jpeg",
+    "modalTextHtml": "<p><strong>Manisa Celal Bayar Üniversitesi</strong> ve <strong>STEM Eğitimcileri Derneği</strong> yürütücülüğünde hazırlanan “STREAM It Up-2!” Projesi’nin Lansman Toplantısı, Manisa Holiday Inn Express Otel’de gerçekleştirildi.</p><p>Projenin paydaşları arasında şu kurumlar yer aldı:</p><ul><li>Regional English Language Office (RELO)</li><li>Manisa İl Milli Eğitim Müdürlüğü</li><li>Zafer Kalkınma Ajansı</li><li>ENM Digital, Doğam Eğitim ve Danışmanlık</li><li>LEGO Education, Teknokta Yenilikçi Öğrenim Çözümleri</li><li>NIAYS, Stellar Lab, Kendin Yap Atölyesi, Kodlamanisa</li><li>Extensa Digital Solutions ve Smyrna Games</li></ul><p>Lansmana <strong>Vali Yaşar Karadeniz</strong>, Manisa Celal Bayar Üniversitesi Rektörü <strong>Prof. Dr. Ahmet Ataç</strong>, Amerika Birleşik Devletleri Büyükelçiliği Eğitim Müşaviri <strong>Roger F. Cohen</strong>, Manisa İl Milli Eğitim Müdürü <strong>Mustafa Dikici</strong> ve Proje Yürütücüsü <strong>Öğr. Gör. Mehmet Nuri Öğüt</strong> gibi isimler katıldı.</p><p>Sanayi ve Teknoloji Bakanı <strong>Mustafa Varank</strong> tarafından gönderilen telgrafın okunması ile başlayan toplantı, paydaş kurumların protokolü imzalamasıyla devam etti.</p><p>Amerika Birleşik Devletleri (ABD) Büyükelçiliği Eğitim Müşaviri <strong>Roger F. Cohen</strong> yaptığı konuşmada şu ifadelere yer verdi:</p><blockquote>\"ABD Büyükelçiliği olarak STREAM It Up projesi ile gurur duyuyoruz. Bilim, teknoloji, sanat, matematik ve İngilizce eğitimini desteklemek önceliklerimiz arasında. İkinci kez desteklediğimiz bu projenin büyük başarı kazanacağına inanıyorum.\"</blockquote><p>Proje kapsamında 81 ilden 81 lise öğrencisine İngilizce, STREAM, Yapay Zekâ ve Metaverse çalışmalarının bütünleşik olarak yer alacağı eğitimlerin Eylül 2022-Haziran 2023 tarihleri arasında uygulanması planlanmaktadır. Proje, 2245 başvuru almıştır.</p><p>Aralık 2022’de başlayacak olan projenin aşamaları şunlardır:</p><ol><li>STREAM ve Yapay Zekâ Mobil Uygulaması</li><li>İngilizce Dil Gelişimi</li><li>STREAM ve Yapay Zekâ Dil Eğitimleri</li><li>Teorik STREAM ve Yapay Zekâ Eğitimleri</li><li>Bilim İnsanları ile Seminerler, Bilim Merkezi Ziyaretleri</li><li>Uygulamalı STREAM ve Yapay Zekâ Eğitimleri</li><li>Proje, Bilim ve Teknoloji Festivali, Proje Sergisi</li><li>STREAM ve Yapay Zekâ Kongresi</li></ol></p>"
+  },
+  {
+    "id": 46,
+    "title": "\"STREAM IT UP!\" PROJESİ ABD BÜYÜKELÇİLİĞİ TARAFINDAN İKİNCİ KEZ DESTEKLENMEYE HAK KAZANDI",
+    "image": "./assets/img/news/SIU_ikincikezdestek.png",
+    "kategori": "destek",
+    "modalId": "haberDetay46",
+    "contentImage": "./assets/img/news/SIU_ikincikezdestek.png",
+    "modalTextHtml": "\"STREAM IT UP!\" Projesi ABD Büyükelçiliği Tarafından İkinci Kez Desteklenmeye Hak Kazandı"
+  }
+]

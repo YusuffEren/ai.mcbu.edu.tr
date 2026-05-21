@@ -1,0 +1,22 @@
+# Environment / Secrets
+.env
+chatbot/.env
+
+# OS files
+.DS_Store
+__MACOSX/
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# Dependencies (if any)
+node_modules/
+vendor/composer/
+
+# Uploads / generated
+uploads/
+*.tmp
